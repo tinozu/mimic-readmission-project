@@ -1,0 +1,14 @@
+# MIMIC-IV data and patient-level derivatives
+data_processed/
+autodl_longformer/*.csv.gz
+outputs/
+
+# Local files
+__pycache__/
+*.py[cod]
+.DS_Store
+.vscode/
+.venv/
+.env
+.env.*
+
